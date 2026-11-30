@@ -14,3 +14,4 @@ Probability & Statistics · Econometrics · C++ · Data Analysis
 
 ## Links
 - LinkedIn: https://www.linkedin.com/in/tohidul-islam-shuvo/
+- Tableau Public: https://public.tableau.com/app/profile/tohidul.shuvo
